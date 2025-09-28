@@ -1,0 +1,60 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+
+
+* {
+
+  font-family: 'Pixelify Sans', sans-serif;
+  
+}
+
+#tittle {
+
+   animation: brilloAnimado 3s ease-in-out infinite alternate;
+
+
+
+}
+
+
+.generate-button.hovered {
+  transform: scale(1.15);
+}
+
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+
+
+
+
+
+
+ @keyframes brilloAnimado {
+      0% {
+        text-shadow: 0 0 1px #fff,
+                     10 0 10px rgb(20, 27, 163),
+                     0 0 20px rgb(121, 98, 207),
+                     0 0 10px rgb(11, 37, 37);
+      }
+      100% {
+        text-shadow: 0 0 10px #fff,
+                     0 0 10px rgb(146, 151, 76),
+                     0 0 20px rgb(66, 83, 34),
+                     0 0 10px rgb(181, 184, 25);
+      }
+
+
+    }
